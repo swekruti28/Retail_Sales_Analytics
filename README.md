@@ -341,14 +341,8 @@ pip install -r requirements.txt
 
 
 \## 👩‍💻 Author
-
-
-
 Swekruti Satapathy  
-
-Sudeshna sen
-
 Final Year Computer Science Student  
 
-Aspiring Data Engineer / Data Analyst
+
 

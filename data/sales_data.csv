@@ -1,0 +1,6 @@
+product_name,category,store_name,city,region,date,quantity,revenue
+Laptop,Electronics,Store A,Bhubaneswar,East,2024-01-10,2,120000
+Mobile,Electronics,Store B,Cuttack,East,2024-01-11,5,75000
+Shirt,Clothing,Store A,Bhubaneswar,East,2024-02-15,10,20000
+TV,Electronics,Store C,Kolkata,East,2024-03-01,1,45000
+Shoes,Clothing,Store B,Cuttack,East,2024-03-05,3,9000
